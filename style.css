@@ -11,21 +11,49 @@ body {
 
 /* // hero section  */
 .hero {
-  background: #452f2f;
   height: 90vh;
-  display: flex;
-  align-items: center;
+  position: relative;
 }
 .hero video {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.hero .content {
-  background: rgba(255, 255, 255, 0.281);
-  width: 300px;
+.hero > div {
+  position: absolute;
+  top: 30vh;
+  left: 10vw;
 
+  background: rgba(74, 70, 70, 0.655);
+  width: 450px;
   border-radius: 5%;
+  padding: 1rem;
+  color: wheat;
+
+  backdrop-filter: blur(8px);
+}
+
+.down {
+  font-size: 5rem;
+  color: orangered;
+  font-weight: bolder;
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: rotate(90deg);
+
+  animation: Godown 1s infinite;
+}
+
+@keyframes Godown {
+  0% {
+    bottom: 100px;
+    left: 50%;
+  }
+  100% {
+    bottom: 50px;
+    left: 50%;
+  }
 }
 /* header section  */
 header {
