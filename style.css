@@ -82,60 +82,48 @@ nav ul li:hover {
   cursor: pointer;
   transform: all 0.5s;
 }
-ul .parallex1 {
-  background-image: url(./assets/p1.jpg);
-  min-height: 500px;
-  background-attachment: fixed; /* The core property */
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.parallex1 h1 {
+
+[class^="img"] {
+  height: 60vh;
   display: flex;
-  justify-content: center;
   align-items: center;
-  background: rgba(0, 0, 0, 0.537);
-  /* width: 40vw; */
-  border-radius: 5%;
+  justify-content: center;
 }
-.parallex2 {
-  background-image: url(./assets/p2.jpg);
-  min-height: 500px;
-  background-attachment: fixed; /* The core property */
-  background-position: center;
-  background-repeat: no-repeat;
+.title {
+  background: rgba(0, 0, 0, 0.573);
+  color: white;
+  font-size: 2rem;
+  padding: 1.4rem 5rem;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1rem;
+  backdrop-filter: blur(3px);
+}
+
+.img1 {
+  background: url(./assets/p1.jpg) no-repeat center;
   background-size: cover;
+  background-attachment: fixed;
 }
-.parallex2 h1 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: rgba(0, 0, 0, 0.537);
-  /* width: 40vw; */
-  border-radius: 5%;
-}
-.parallex3 {
-  background-image: url(./assets/p3.jpg);
-  min-height: 500px;
-  background-attachment: fixed; /* The core property */
-  background-position: center;
-  background-repeat: no-repeat;
+.img2 {
+  background: url(./assets/p2.jpg) no-repeat center;
   background-size: cover;
+  background-attachment: fixed;
 }
-.parallex3 h1 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: rgba(0, 0, 0, 0.537);
-  /* width: 40vw; */
-  border-radius: 5%;
+.img3 {
+  background: url(./assets/p3.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
 }
+.img4 {
+  background: url(./assets/p4.jpg) no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
 footer {
   background: black;
-  height: 10vh;
+  padding: 4rem;
   color: white;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  text-align: center;
 }
